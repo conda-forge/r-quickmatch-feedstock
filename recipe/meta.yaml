@@ -3,7 +3,7 @@
 
 package:
   name: r-quickmatch
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 218ba3570741e46d8fcb98ed5958ddca4465fe7db1c7cf7f3fbebb3f4a4866e4
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
